@@ -10,8 +10,10 @@ bin/
 # logs
 *.log
 
-# Eclipse
-.settings/
+# eclipse
+**/.settings/
+**/.project
+**/.classpath
 .metadata/
 .recommenders/
 *.launch
