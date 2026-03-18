@@ -1,0 +1,31 @@
+# build
+target/
+bin/
+
+# compiled
+*.class
+*.jar
+*.war
+
+# logs
+*.log
+
+# Eclipse
+.settings/
+.metadata/
+.recommenders/
+*.launch
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# temp
+*.tmp
+*.bak
+
+# local config
+application-local.properties
+application-local.yml
+application-dev-local.yml
